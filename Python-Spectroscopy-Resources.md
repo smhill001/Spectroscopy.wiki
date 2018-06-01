@@ -4,3 +4,4 @@ Among the few things I've done is looked at other resources pertaining to spectr
 1. [Scikit-spectra](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.bs/) is an exploratory program - not specifically tied to astronomy - based on [Pandas](http://pandas.pydata.org/pandas-docs/version/0.15/tutorials.html). A Pandas plotting reference is [here](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.plot.html).
 1. [specutils](https://media.readthedocs.org/pdf/specutils/latest/specutils.pdf) is an astropy affiliated package that provides a basic interface for the loading, manipulation, and low-level analysis of spectroscopic
 data. An HTLM resource is [here](https://specutils.readthedocs.io/en/latest/).
+1. [ASTROPHYSICS](https://pythonhosted.org/Astropysics/)for Python is really important. It contains a spectroscopy library, a photometry library and an image processing library among many others.
