@@ -2,4 +2,4 @@ This project is intended to create my first version controlled spectroscopy code
 
 As of 2019-02-18, there are two main coding efforts:
 1. The consolidation of the _/SPLibraries_ codes, run under _SpectralProcessingScript_ and _SpectrumFromFITS_, which are actually under the _/Spectroscopy_ repo.
-1. A new code base that is object oriented represented by _SpectrumFromFITS1_, which uses the _/Spectroscopy_ libraries _FITSSpecUtils_ and _GeneralSpecUtils_.
+1. A new code base that is object oriented represented by _SpectrumFromFITS1_, which uses the _/Spectroscopy_ libraries _FITSSpecUtils_ and _GeneralSpecUtils_ as well as the _SysRespLIB_ under the _/Techniques_ repository.
