@@ -6,8 +6,11 @@ There two input configuration/model files for processing an observed spectrum to
 
 A useful parameter that could be added is a citation for the source of the strength and possibly the wavelength center. Three files currently exist, with their contents focused on the type of astrophysical body associated with the bands and lines: Telluric_Bands.txt, Solar_Lines.txt, and Planetary_Bands.txt. An additional file might be Nebula_Lines.txt. Each file is functionally analogous to the Target files for Galaxies, Stars, etc. that I have for astrophysical objects. Since these parameters are fixed, the files are located in the /Spectrophotometry/Spectroscopy/ directory and are part of this repository.
 
-The second table is tied to the EW extraction parameters. This is really a processing configuration file. The closest analogy would be to a Plot Setup configuration file.It includes:
-   1. the measurement wavelength range (WV0, WV1), 
-   1. the continuum reference width on each side of the measurement range (WVCont), 
-   1. and the name of the physical reference file above. 
+The second table is tied to the EW extraction parameters and functions a processing configuration file. The closest analogy would be to a Plot Setup configuration file. It includes:
+   1. Type: Whether the band/line is telluric, solar, or planetary
+   1. ID: The band identifier string, e.g., 889CH4
+   1. WV0: The beginning wavelength for the band measurement interval, 
+   1. WV1: The ending wavelength for the band measurement interval, 
+   1. WVCont: The width of the reference continuum on each side of the measurement interval. 
+
 1. A table of label and annotation information. This should be separate from the physical parameters since these may be changed depending on the use case.
