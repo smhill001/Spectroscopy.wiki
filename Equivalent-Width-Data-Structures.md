@@ -9,8 +9,8 @@ A useful parameter that could be added is a citation for the source of the stren
 The second table is tied to the EW extraction parameters and functions a processing configuration file. The closest analogy would be to a Plot Setup configuration file. It includes:
    1. Type: Whether the band/line is telluric, solar, or planetary
    1. ID: The band identifier string, e.g., 889CH4
-   1. WV0: The beginning wavelength for the band measurement interval, 
-   1. WV1: The ending wavelength for the band measurement interval, 
-   1. WVCont: The width of the reference continuum on each side of the measurement interval. 
+   1. WV0: The beginning wavelength for the band measurement interval
+   1. WV1: The ending wavelength for the band measurement interval 
+   1. WVCont: The width of the reference continuum on each side of the measurement interval
 
-1. A table of label and annotation information. This should be separate from the physical parameters since these may be changed depending on the use case.
+A table of label and annotation information. This should be separate from the physical parameters since these may be changed depending on the use case.
